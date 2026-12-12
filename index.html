@@ -7,14 +7,15 @@
 <meta name="description" content="Kaan (cykaan) — building lightweight 3D & gamedev tools, hand in hand with AI.">
 <link rel="icon" href="https://github.com/cykaan.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sedgwick+Ave+Display&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Sedgwick+Ave+Display&display=swap" rel="stylesheet">
 <style>
-:root{--g:#FFD400;--g2:#FFD400;--ink:#F5F5F5;--dim:#BDB38A;--pink:#FFE45C;--gold:#FFD400;--bg:#050505}
+:root{--g:#ffbe6a;--g2:#ffc46b;--ink:#f6eadf;--dim:#e2c3a8;--pink:#ffbf8f;--gold:#ffc46b;--bg:#241828}
 *{box-sizing:border-box}
-html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"Sedgwick Ave Display","Courier New",Courier,monospace;font-size:19px}
+html,body{margin:0;background:linear-gradient(180deg,#2b1d3f 0%,#4a2a4f 35%,#7a3d57 70%,#a8505a 100%) fixed;color:var(--ink);font-family:"Atkinson Hyperlegible",Verdana,sans-serif;font-size:18px;line-height:1.65}
+h1,h2,button#go,.tag{font-family:"Sedgwick Ave Display","Atkinson Hyperlegible",sans-serif}
 canvas#rain{position:fixed;inset:0;width:100%;height:100%;z-index:0}
 main{position:relative;z-index:1;max-width:880px;margin:0 auto;padding:40px 20px 80px}
-.card{background:rgba(0,0,0,.78);border:1px solid rgba(255,212,0,.4);border-radius:14px;padding:28px 28px 22px;margin-bottom:22px;backdrop-filter:blur(2px)}
+.card{background:rgba(30,20,36,.82);border:1px solid rgba(255,190,106,.4);border-radius:14px;padding:28px 28px 22px;margin-bottom:22px;backdrop-filter:blur(2px)}
 .top{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
 .top img{width:96px;height:96px;border-radius:50%;border:2px solid var(--g)}
 h1{margin:0;font-size:34px;color:var(--g2);letter-spacing:1px}
@@ -24,13 +25,13 @@ p{line-height:1.6;margin:8px 0}
 .song a{color:var(--gold)}
 a{color:var(--pink);text-decoration:none}a:hover{text-decoration:underline}
 ul{list-style:none;padding:0;margin:0}
-li{padding:10px 0;border-top:1px dashed rgba(255,212,0,.2);line-height:1.5}
+li{padding:10px 0;border-top:1px dashed rgba(255,190,106,.25);line-height:1.5}
 li:first-child{border-top:0}
 li b{color:var(--pink)}
 .tag{font-size:12px;color:var(--bg);background:var(--g2);border-radius:4px;padding:1px 6px;margin-left:6px;white-space:nowrap}
 .tag.p{background:#3a3a3a;color:var(--ink)}
 .btnbar{position:sticky;top:12px;z-index:2;display:flex;justify-content:center;margin-bottom:22px}
-button#go{font:28px "Sedgwick Ave Display","Courier New",monospace;letter-spacing:3px;color:#000;background:var(--g);border:3px solid #000;border-radius:12px;padding:14px 30px;cursor:pointer;box-shadow:0 0 24px rgba(255,212,0,.45);transition:transform .1s}
+button#go{font-size:30px;letter-spacing:3px;color:#2a1524;background:var(--g);border:3px solid #2a1524;border-radius:12px;padding:14px 30px;cursor:pointer;box-shadow:0 0 18px rgba(255,190,106,.35);transition:transform .1s}
 button#go:hover{transform:scale(1.04)}button#go:active{transform:scale(.97)}
 .banner{width:100%;border-radius:10px;display:block}
 footer{text-align:center;font-size:12px;color:var(--dim)}
@@ -54,7 +55,7 @@ footer{text-align:center;font-size:12px;color:var(--dim)}
 <p class="dim" data-x>3D ve oyun geliştirme için hafif araçlar — yapay zekâyla birlikte.</p>
 </section>
 <section class="card">
-<h2 data-x>🌙 The Vibe</h2>
+<h2 data-x>🌅 The Vibe</h2>
 <p data-x>Not a classic coder. I design the tools, set the direction and build them together with AI (Claude) — calm, steady, a little further every night. The goal: lightweight, faster takes on heavy creative software, tools that make people's work easier.</p>
 <p data-x>I'm also a contributor to upstream <a href="https://github.com/wrong-nebula/sculta" target="_blank" rel="noopener">sculta</a> (formerly Forma).</p>
 </section>
@@ -80,7 +81,7 @@ footer{text-align:center;font-size:12px;color:var(--dim)}
 <p data-x>kımıltı and Fl0wers will be open source under AGPL-3.0-or-later: anyone can use, study and improve them, and every improved copy — even one offered as an online service — must stay open too. Contributions go under a simple contributor agreement (CLA); commercial licenses are available on request.</p>
 <p data-x>Find me on <a href="https://x.com/themightybok" target="_blank" rel="noopener">X @themightybok</a> and <a href="https://github.com/cykaan" target="_blank" rel="noopener">GitHub @cykaan</a>.</p>
 </section>
-<img class="banner" src="https://raw.githubusercontent.com/cykaan/cykaan/main/banner-night.png" alt="Brug in a black and yellow city at night">
+<img class="banner" src="https://raw.githubusercontent.com/cykaan/cykaan/main/banner-sunset.svg" alt="Brug in a sunset city">
 </div>
 <footer><p>Stay focused, keep building. · Made with Claude</p></footer>
 </main>
@@ -92,10 +93,10 @@ const D="0123456789",rd=()=>D[Math.random()*10|0];
 const cv=document.getElementById("rain"),cx=cv.getContext("2d");let cols=[],fs=16,speed=1;
 function rs(){cv.width=innerWidth;cv.height=innerHeight;cols=Array.from({length:Math.ceil(innerWidth/fs)},()=>Math.random()*-60)}
 addEventListener("resize",rs);rs();
-function rain(){cx.fillStyle="rgba(5,5,5,.10)";cx.fillRect(0,0,cv.width,cv.height);cx.font=fs+"px 'Sedgwick Ave Display', Courier New, monospace";
-cols.forEach((y,i)=>{cx.fillStyle=Math.random()<.05?"#FFFFFF":(Math.random()<.5?"#FFD400":"#8a8266");cx.globalAlpha=.45;cx.fillText(rd(),i*fs,cv.height-y*fs);cx.globalAlpha=1;
+function rain(){cx.globalCompositeOperation="destination-out";cx.fillStyle="rgba(0,0,0,.12)";cx.fillRect(0,0,cv.width,cv.height);cx.globalCompositeOperation="source-over";cx.font=fs+"px 'Atkinson Hyperlegible', Verdana, sans-serif";
+cols.forEach((y,i)=>{cx.fillStyle=Math.random()<.5?"#ffbe6a":"#e2c3a8";cx.globalAlpha=.22;cx.fillText(rd(),i*fs,cv.height-y*fs);cx.globalAlpha=1;
 cols[i]=(y*fs>cv.height&&Math.random()>.975)?0:y+speed});}
-let last=0;(function loop(t){if(t-last>70){rain();last=t}requestAnimationFrame(loop)})(0);
+let last=0;if(!reduce)(function loop(t){if(t-last>110){rain();last=t}requestAnimationFrame(loop)})(0);
 /* text nodes */
 const nodes=[];const w=document.createTreeWalker(document.getElementById("c"),NodeFilter.SHOW_TEXT);
 while(w.nextNode()){const n=w.currentNode;if(n.nodeValue.trim()&&n.parentElement.closest("[data-x]"))nodes.push({n,o:[...n.nodeValue]})}
