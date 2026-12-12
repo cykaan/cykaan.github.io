@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kaan · cykaan</title>
+<meta name="description" content="Kaan (cykaan) — building lightweight 3D & gamedev tools, hand in hand with AI.">
+<link rel="icon" href="https://github.com/cykaan.png">
+<style>
+:root{--g:#2BFF88;--g2:#7CFFB2;--ink:#E8F6EE;--dim:#9DBFAD;--pink:#F7A8C4;--gold:#FFD45E;--bg:#050c08}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"Courier New",Courier,monospace}
+canvas#rain{position:fixed;inset:0;width:100%;height:100%;z-index:0}
+main{position:relative;z-index:1;max-width:880px;margin:0 auto;padding:40px 20px 80px}
+.card{background:rgba(5,16,10,.82);border:1px solid rgba(43,255,136,.35);border-radius:14px;padding:28px 28px 22px;margin-bottom:22px;backdrop-filter:blur(2px)}
+.top{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.top img{width:96px;height:96px;border-radius:50%;border:2px solid var(--g)}
+h1{margin:0;font-size:34px;color:var(--g2);letter-spacing:1px}
+h2{margin:0 0 12px;font-size:20px;color:var(--g2)}
+p{line-height:1.6;margin:8px 0}
+.dim{color:var(--dim)}
+.song a{color:var(--gold)}
+a{color:var(--pink);text-decoration:none}a:hover{text-decoration:underline}
+ul{list-style:none;padding:0;margin:0}
+li{padding:10px 0;border-top:1px dashed rgba(43,255,136,.18);line-height:1.5}
+li:first-child{border-top:0}
+li b{color:var(--pink)}
+.tag{font-size:12px;color:var(--bg);background:var(--g2);border-radius:4px;padding:1px 6px;margin-left:6px;white-space:nowrap}
+.tag.p{background:#4a5a52;color:var(--ink)}
+.btnbar{position:sticky;top:12px;z-index:2;display:flex;justify-content:center;margin-bottom:22px}
+button#go{font:bold 20px "Courier New",monospace;color:var(--g2);background:#06100b;border:3px solid var(--g);border-radius:12px;padding:14px 26px;cursor:pointer;box-shadow:0 0 18px rgba(43,255,136,.35);transition:transform .1s}
+button#go:hover{transform:scale(1.04)}button#go:active{transform:scale(.97)}
+.banner{width:100%;border-radius:10px;display:block}
+footer{text-align:center;font-size:12px;color:var(--dim)}
+.enc a{pointer-events:none}
+</style>
+</head>
+<body>
+<canvas id="rain" aria-hidden="true"></canvas>
+<main>
+<div class="btnbar"><button id="go" type="button">▶ KODU ÇÖZ · DECODE</button></div>
+<div id="c">
+<section class="card">
+<div class="top">
+<img src="https://github.com/cykaan.png" alt="Brug, Kaan's avatar">
+<div>
+<h1 data-x>Kaan // cykaan</h1>
+<p class="song" data-x>🎵 <a href="https://youtu.be/1Y0Ou6z7rFM" target="_blank" rel="noopener">Damn, it feels good to be me</a></p>
+</div>
+</div>
+<p data-x><b>Building lightweight 3D &amp; gamedev tools, hand in hand with AI.</b></p>
+<p class="dim" data-x>3D ve oyun geliştirme için hafif araçlar — yapay zekâyla birlikte.</p>
+</section>
+<section class="card">
+<h2 data-x>About Me</h2>
+<p data-x>I'm not a classic coder. I design tools, decide where they're going, and build them together with AI (Claude). My goal: lightweight, faster alternatives to heavy, widely used creative software — tools that make people's work easier.</p>
+<p data-x>I'm also a contributor to upstream <a href="https://github.com/wrong-nebula/sculta" target="_blank" rel="noopener">sculta</a> (formerly Forma).</p>
+</section>
+<section class="card">
+<h2 data-x>3D Tools</h2>
+<ul>
+<li data-x><b><a href="https://github.com/cykaan/forma-tr" target="_blank" rel="noopener">forma-tr</a></b><span class="tag">active</span> — a Turkish-first fork of sculta (formerly Forma), the pure-Rust 3D modeling engine for AI agents. Turkish support and filling gaps like animation.</li>
+<li data-x><b>kımıltı</b><span class="tag p">soon</span> — an animation companion for forma-tr that brings models to life, working side by side through .glb files.</li>
+<li data-x><b>Fl0wers</b><span class="tag p">soon</span> — a Rust level/scene engine that turns real-world map data into game levels, with buildings that follow their real shapes.</li>
+</ul>
+</section>
+<section class="card">
+<h2 data-x>Also Building</h2>
+<ul>
+<li data-x><b>Persistent in a Pocket</b><span class="tag">active</span> — a PC strategy game in Unreal Engine 5: slot-machine luck meets Warband-style battles in an alternate-history Turkey.</li>
+<li data-x><b>DropWatch</b><span class="tag">active</span> — a fast stock &amp; drop watcher for US shops with a desktop app: pick what you collect, it builds the watchlist.</li>
+<li data-x><b>Hediye Ligi</b><span class="tag">active</span> — a 3D football simulation for TikTok LIVE where viewers' gifts change the match.</li>
+<li data-x><b>Scorbarian</b><span class="tag">active</span> — a match info &amp; analysis app for football and basketball fans.</li>
+<li data-x><b>Brugbot</b><span class="tag p">paused</span> — a multi-agent AI trading bot, running in paper mode.</li>
+</ul>
+</section>
+<section class="card">
+<h2 data-x>Open Source</h2>
+<p data-x>kımıltı and Fl0wers will be open source under AGPL-3.0-or-later: anyone can use, study and improve them, and every improved copy — even one offered as an online service — must stay open too. Contributions go under a simple contributor agreement (CLA); commercial licenses are available on request.</p>
+<p data-x>Find me on <a href="https://x.com/themightybok" target="_blank" rel="noopener">X @themightybok</a> and <a href="https://github.com/cykaan" target="_blank" rel="noopener">GitHub @cykaan</a>.</p>
+</section>
+<img class="banner" src="https://raw.githubusercontent.com/cykaan/cykaan/main/brug-banner.png" alt="Brug standing on a little isometric city">
+</div>
+<footer><p>Made with Claude · press the button again to re-encode</p></footer>
+</main>
+<script>
+(()=>{
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const D="0123456789",rd=()=>D[Math.random()*10|0];
+/* digit rain */
+const cv=document.getElementById("rain"),cx=cv.getContext("2d");let cols=[],fs=16,speed=1;
+function rs(){cv.width=innerWidth;cv.height=innerHeight;cols=Array.from({length:Math.ceil(innerWidth/fs)},()=>Math.random()*-60)}
+addEventListener("resize",rs);rs();
+function rain(){cx.fillStyle="rgba(5,12,8,.12)";cx.fillRect(0,0,cv.width,cv.height);cx.font=fs+"px Courier New, monospace";
+cols.forEach((y,i)=>{cx.fillStyle=Math.random()<.04?"#C8FFE0":"#2BFF88";cx.globalAlpha=.55;cx.fillText(rd(),i*fs,y*fs);cx.globalAlpha=1;
+cols[i]=(y*fs>cv.height&&Math.random()>.975)?0:y+speed});}
+let last=0;(function loop(t){if(t-last>50){rain();last=t}requestAnimationFrame(loop)})(0);
+/* text nodes */
+const nodes=[];const w=document.createTreeWalker(document.getElementById("c"),NodeFilter.SHOW_TEXT);
+while(w.nextNode()){const n=w.currentNode;if(n.nodeValue.trim()&&n.parentElement.closest("[data-x]"))nodes.push({n,o:[...n.nodeValue]})}
+const total=nodes.reduce((a,x)=>a+x.o.length,0);
+let state="enc",rev=null;
+const isGlyph=c=>/\S/.test(c)&&c!=="🎵";
+function enc(){nodes.forEach(x=>x.n.nodeValue=x.o.map(c=>isGlyph(c)?rd():c).join(""))}
+const c=document.getElementById("c"),btn=document.getElementById("go");
+function setEnc(){state="enc";c.classList.add("enc");btn.textContent="▶ KODU ÇÖZ · DECODE";speed=1;enc()}
+setEnc();
+let flick=setInterval(()=>{if(state==="enc")enc()},90);
+function decode(){state="dec";btn.disabled=true;speed=2.4;
+const start=performance.now(),dur=reduce?0:2600;let idx=0;
+nodes.forEach(x=>{x.t=x.o.map(()=> (idx++/total)*dur*0.75+Math.random()*dur*0.25)});
+(function step(){const e=performance.now()-start;let done=true;
+nodes.forEach(x=>{x.n.nodeValue=x.o.map((ch,i)=>{if(e>=x.t[i]||!isGlyph(ch))return ch;done=false;return rd()}).join("")});
+if(!done)requestAnimationFrame(step);else{state="plain";c.classList.remove("enc");btn.disabled=false;btn.textContent="↺ TEKRAR ŞİFRELE · RE-ENCODE";speed=1}})()}
+btn.addEventListener("click",()=>{if(state==="enc")decode();else if(state==="plain")setEnc()});
+})();
+</script>
+<noscript><style>.btnbar{display:none}</style></noscript>
+</body>
+</html>
