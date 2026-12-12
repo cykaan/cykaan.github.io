@@ -7,11 +7,11 @@
 <meta name="description" content="Kaan (cykaan) — building lightweight 3D & gamedev tools, hand in hand with AI.">
 <link rel="icon" href="https://github.com/cykaan.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=New+Rocker&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sedgwick+Ave+Display&display=swap" rel="stylesheet">
 <style>
 :root{--g:#FFD400;--g2:#FFD400;--ink:#F5F5F5;--dim:#BDB38A;--pink:#FFE45C;--gold:#FFD400;--bg:#050505}
 *{box-sizing:border-box}
-html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"New Rocker","Courier New",Courier,monospace;font-size:17px}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"Sedgwick Ave Display","Courier New",Courier,monospace;font-size:19px}
 canvas#rain{position:fixed;inset:0;width:100%;height:100%;z-index:0}
 main{position:relative;z-index:1;max-width:880px;margin:0 auto;padding:40px 20px 80px}
 .card{background:rgba(0,0,0,.78);border:1px solid rgba(255,212,0,.4);border-radius:14px;padding:28px 28px 22px;margin-bottom:22px;backdrop-filter:blur(2px)}
@@ -30,7 +30,7 @@ li b{color:var(--pink)}
 .tag{font-size:12px;color:var(--bg);background:var(--g2);border-radius:4px;padding:1px 6px;margin-left:6px;white-space:nowrap}
 .tag.p{background:#3a3a3a;color:var(--ink)}
 .btnbar{position:sticky;top:12px;z-index:2;display:flex;justify-content:center;margin-bottom:22px}
-button#go{font:28px "New Rocker","Courier New",monospace;letter-spacing:3px;color:#000;background:var(--g);border:3px solid #000;border-radius:12px;padding:14px 30px;cursor:pointer;box-shadow:0 0 24px rgba(255,212,0,.45);transition:transform .1s}
+button#go{font:28px "Sedgwick Ave Display","Courier New",monospace;letter-spacing:3px;color:#000;background:var(--g);border:3px solid #000;border-radius:12px;padding:14px 30px;cursor:pointer;box-shadow:0 0 24px rgba(255,212,0,.45);transition:transform .1s}
 button#go:hover{transform:scale(1.04)}button#go:active{transform:scale(.97)}
 .banner{width:100%;border-radius:10px;display:block}
 footer{text-align:center;font-size:12px;color:var(--dim)}
@@ -92,7 +92,7 @@ const D="0123456789",rd=()=>D[Math.random()*10|0];
 const cv=document.getElementById("rain"),cx=cv.getContext("2d");let cols=[],fs=16,speed=1;
 function rs(){cv.width=innerWidth;cv.height=innerHeight;cols=Array.from({length:Math.ceil(innerWidth/fs)},()=>Math.random()*-60)}
 addEventListener("resize",rs);rs();
-function rain(){cx.fillStyle="rgba(5,5,5,.10)";cx.fillRect(0,0,cv.width,cv.height);cx.font=fs+"px 'New Rocker', Courier New, monospace";
+function rain(){cx.fillStyle="rgba(5,5,5,.10)";cx.fillRect(0,0,cv.width,cv.height);cx.font=fs+"px 'Sedgwick Ave Display', Courier New, monospace";
 cols.forEach((y,i)=>{cx.fillStyle=Math.random()<.05?"#FFFFFF":(Math.random()<.5?"#FFD400":"#8a8266");cx.globalAlpha=.45;cx.fillText(rd(),i*fs,cv.height-y*fs);cx.globalAlpha=1;
 cols[i]=(y*fs>cv.height&&Math.random()>.975)?0:y+speed});}
 let last=0;(function loop(t){if(t-last>70){rain();last=t}requestAnimationFrame(loop)})(0);
