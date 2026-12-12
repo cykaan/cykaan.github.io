@@ -38,7 +38,7 @@ footer{text-align:center;font-size:12px;color:var(--dim)}
 <body>
 <canvas id="rain" aria-hidden="true"></canvas>
 <main>
-<div class="btnbar"><button id="go" type="button">▶ DECODE</button></div>
+<div class="btnbar"><button id="go" type="button">DECODE</button></div>
 <div id="c">
 <section class="card">
 <div class="top">
@@ -69,9 +69,8 @@ footer{text-align:center;font-size:12px;color:var(--dim)}
 <ul>
 <li data-x><b>Persistent in a Pocket</b><span class="tag">active</span> — a PC strategy game in Unreal Engine 5: slot-machine luck meets Warband-style battles in an alternate-history Turkey.</li>
 <li data-x><b>DropWatch</b><span class="tag">active</span> — a fast stock &amp; drop watcher for US shops with a desktop app: pick what you collect, it builds the watchlist.</li>
-<li data-x><b>Hediye Ligi</b><span class="tag">active</span> — a 3D football simulation for TikTok LIVE where viewers' gifts change the match.</li>
 <li data-x><b>Scorbarian</b><span class="tag">active</span> — a match info &amp; analysis app for football and basketball fans.</li>
-<li data-x><b>Brugbot</b><span class="tag p">paused</span> — a multi-agent AI trading bot, running in paper mode.</li>
+<li data-x><b>Brugbot</b><span class="tag p">paused</span> — a multi-agent AI trading bot.</li>
 </ul>
 </section>
 <section class="card">
@@ -103,7 +102,7 @@ let state="enc",rev=null;
 const isGlyph=c=>/\S/.test(c)&&c!=="🎵";
 function enc(){nodes.forEach(x=>x.n.nodeValue=x.o.map(c=>isGlyph(c)?rd():c).join(""))}
 const c=document.getElementById("c"),btn=document.getElementById("go");
-function setEnc(){state="enc";c.classList.add("enc");btn.textContent="▶ DECODE";speed=1;enc()}
+function setEnc(){state="enc";c.classList.add("enc");btn.textContent="DECODE";speed=1;enc()}
 setEnc();
 let flick=setInterval(()=>{if(state==="enc")enc()},90);
 function decode(){state="dec";btn.disabled=true;speed=2.4;
@@ -111,8 +110,8 @@ const start=performance.now(),dur=reduce?0:2600;let idx=0;
 nodes.forEach(x=>{x.t=x.o.map(()=> (idx++/total)*dur*0.75+Math.random()*dur*0.25)});
 (function step(){const e=performance.now()-start;let done=true;
 nodes.forEach(x=>{x.n.nodeValue=x.o.map((ch,i)=>{if(e>=x.t[i]||!isGlyph(ch))return ch;done=false;return rd()}).join("")});
-if(!done)requestAnimationFrame(step);else{state="plain";c.classList.remove("enc");btn.disabled=false;btn.textContent="↺ RE-ENCODE";speed=1}})()}
-btn.addEventListener("click",()=>{if(state==="enc")decode();else if(state==="plain")setEnc()});
+if(!done)requestAnimationFrame(step);else{state="plain";c.classList.remove("enc");btn.disabled=false;btn.textContent="DECODE";speed=1}})()}
+btn.addEventListener("click",()=>{if(state==="enc")decode();else if(state==="plain"){setEnc();setTimeout(decode,400)}});
 })();
 </script>
 <noscript><style>.btnbar{display:none}</style></noscript>
