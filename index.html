@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Kaan · cykaan</title>
-<meta name="description" content="Kaan (cykaan) — building lightweight 3D & gamedev tools, hand in hand with AI.">
+<title>Kaan // cykaan</title>
+<meta name="description" content="Kaan (cykaan): building lightweight 3D & gamedev tools, hand in hand with AI.">
 <link rel="icon" href="https://github.com/cykaan.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Sedgwick+Ave+Display&display=swap" rel="stylesheet">
@@ -31,8 +31,10 @@ li b{color:var(--pink)}
 .tag{font-size:12px;color:var(--bg);background:var(--g2);border-radius:4px;padding:1px 6px;margin-left:6px;white-space:nowrap}
 .tag.p{background:#3a3a3a;color:var(--ink)}
 .btnbar{position:sticky;top:12px;z-index:2;display:flex;justify-content:center;margin-bottom:22px}
-button#go{font-size:30px;letter-spacing:3px;color:#2a1524;background:var(--g);border:3px solid #2a1524;border-radius:12px;padding:14px 30px;cursor:pointer;box-shadow:0 0 18px rgba(255,190,106,.35);transition:transform .1s}
-button#go:hover{transform:scale(1.04)}button#go:active{transform:scale(.97)}
+button#go{font-size:30px;letter-spacing:3px;color:#2a1524;background:var(--g);border:3px solid #2a1524;border-radius:12px;padding:14px 30px;cursor:pointer;transition:background-color .15s}
+button#go:hover{background:#ffd08f}button#go:active{background:#f2a65e}
+button#go:focus-visible,a:focus-visible{outline:3px solid #ffe9c8;outline-offset:3px;border-radius:4px}
+a:focus-visible{text-decoration:underline}
 .banner{width:100%;border-radius:10px;display:block}
 footer{text-align:center;font-size:12px;color:var(--dim)}
 .enc a{pointer-events:none}
@@ -52,34 +54,34 @@ footer{text-align:center;font-size:12px;color:var(--dim)}
 </div>
 </div>
 <p data-x><b>Young, wild &amp; free. Lightweight tools. Building 3D &amp; gamedev tools, hand in hand with AI.</b></p>
-<p class="dim" data-x>3D ve oyun geliştirme için hafif araçlar — yapay zekâyla birlikte.</p>
+<p class="dim" data-x>3D ve oyun geliştirme için hafif araçlar, yapay zekâyla birlikte.</p>
 </section>
 <section class="card">
 <h2 data-x>🌅 The Vibe</h2>
-<p data-x>Not a classic coder. I design the tools, set the direction and build them together with AI, running on a growing kit of my own private skills — custom instructions and workflows that teach it how I work, so every project starts from the same playbook. Calm, steady, a little further every night. The goal: lightweight, faster takes on heavy creative software, tools that make people's work easier.</p>
-<p data-x>Also an open-source contributor: 40+ merged PRs and counting — in <a href="https://github.com/wrong-nebula/sculta" target="_blank" rel="noopener">sculta</a> (formerly Forma), <a href="https://github.com/erkamyaman/safe-anything" target="_blank" rel="noopener">safe-anything</a>, <a href="https://github.com/erkamyaman/sleepytoken" target="_blank" rel="noopener">sleepytoken</a> and <a href="https://github.com/RustPython/RustPython" target="_blank" rel="noopener">RustPython</a>. <a href="https://github.com/pulls?q=author%3Acykaan+is%3Apr+is%3Amerged+-user%3Acykaan" target="_blank" rel="noopener">See them all →</a></p>
+<p data-x>Not a classic coder. I design the tools, set the direction and build them together with AI, running on a growing kit of my own private skills (custom instructions and workflows that teach it how I work), so every project starts from the same playbook. Calm, steady, a little further every night. The goal: lightweight, faster takes on heavy creative software, tools that make people's work easier.</p>
+<p data-x>Also an open-source contributor: 40+ merged PRs and counting, in <a href="https://github.com/wrong-nebula/sculta" target="_blank" rel="noopener">sculta</a> (formerly Forma), <a href="https://github.com/erkamyaman/safe-anything" target="_blank" rel="noopener">safe-anything</a>, <a href="https://github.com/erkamyaman/sleepytoken" target="_blank" rel="noopener">sleepytoken</a> and <a href="https://github.com/RustPython/RustPython" target="_blank" rel="noopener">RustPython</a>. <a href="https://github.com/pulls?q=author%3Acykaan+is%3Apr+is%3Amerged+-user%3Acykaan" target="_blank" rel="noopener">See them all</a></p>
 </section>
 <section class="card">
 <h2 data-x>🟡 On The Board</h2>
 <ul>
-<li data-x><b><a href="https://github.com/cykaan/forma-tr" target="_blank" rel="noopener">forma-tr</a></b><span class="tag">active</span> — a Turkish-first fork of sculta (formerly Forma), the pure-Rust 3D modeling engine for AI agents. Turkish support and filling gaps like animation.</li>
-<li data-x><b>kımıltı</b><span class="tag p">soon</span> — an animation companion for forma-tr that brings models to life, working side by side through .glb files.</li>
-<li data-x><b>Fl0wers</b><span class="tag p">soon</span> — a Rust level/scene engine that turns real-world map data into game levels, with buildings that follow their real shapes.</li>
-<li data-x><b>Rust game engine</b><span class="tag p">early</span> — a very fast engine that plays the .glb output of forma-tr, Fl0wers and kımıltı: animation, physics and particle effects, on desktop, phone and web. Describe a game in plain words, approve the recipe, it builds it.</li>
+<li data-x><b><a href="https://github.com/cykaan/forma-tr" target="_blank" rel="noopener">forma-tr</a></b>: a Turkish-first fork of sculta (formerly Forma), the pure-Rust 3D modeling engine for AI agents. Turkish support and filling gaps like animation. <span class="tag">active</span></li>
+<li data-x><b>kımıltı</b>: an animation companion for forma-tr that brings models to life, working side by side through .glb files. <span class="tag p">soon</span></li>
+<li data-x><b>Fl0wers</b>: a Rust level/scene engine that turns real-world map data into game levels, with buildings that follow their real shapes. <span class="tag p">soon</span></li>
+<li data-x><b>Rust game engine</b>: a very fast engine that plays the .glb output of forma-tr, Fl0wers and kımıltı, with animation, physics and particle effects, on desktop, phone and web. Describe a game in plain words, approve the recipe, it builds it. <span class="tag p">early</span></li>
 </ul>
 </section>
 <section class="card">
 <h2 data-x>🎮 Also Cooking</h2>
 <ul>
-<li data-x><b>Persistent in a Pocket</b><span class="tag">active</span> — a PC strategy game in Unreal Engine 5: slot-machine luck meets Warband-style battles in an alternate-history Turkey.</li>
-<li data-x><b>DropWatch</b><span class="tag">active</span> — a fast stock &amp; drop watcher for US shops with a desktop app: pick what you collect, it builds the watchlist. Now with card tools too: photo-based grading and &ldquo;grading deals&rdquo; for raw cards worth grading.</li>
-<li data-x><b>Scorbarian</b><span class="tag">active</span> — a match info &amp; analysis app for football and basketball fans.</li>
-<li data-x><b>Brugbot</b><span class="tag p">paused</span> — a multi-agent AI trading bot.</li>
+<li data-x><b>Persistent in a Pocket</b>: a PC strategy game in Unreal Engine 5, where slot-machine luck meets Warband-style battles in an alternate-history Turkey. <span class="tag">active</span></li>
+<li data-x><b>DropWatch</b>: a fast stock &amp; drop watcher for US shops with a desktop app. Pick what you collect and it builds the watchlist. Now with card tools too, like photo-based grading and &ldquo;grading deals&rdquo; for raw cards worth grading. <span class="tag">active</span></li>
+<li data-x><b>Scorbarian</b>: a match info &amp; analysis app for football and basketball fans. <span class="tag">active</span></li>
+<li data-x><b>Brugbot</b>: a multi-agent AI trading bot. <span class="tag p">paused</span></li>
 </ul>
 </section>
 <section class="card">
 <h2 data-x>🤝 Open Source</h2>
-<p data-x>kımıltı and Fl0wers will be open source under AGPL-3.0-or-later: anyone can use, study and improve them, and every improved copy — even one offered as an online service — must stay open too. Contributions go under a simple contributor agreement (CLA); commercial licenses are available on request.</p>
+<p data-x>kımıltı and Fl0wers will be open source under AGPL-3.0-or-later: anyone can use, study and improve them, and every improved copy, even one offered as an online service, must stay open too. Contributions go under a simple contributor agreement (CLA); commercial licenses are available on request.</p>
 <p data-x>Find me on <a href="https://x.com/themightybok" target="_blank" rel="noopener">X @themightybok</a> and <a href="https://github.com/cykaan" target="_blank" rel="noopener">GitHub @cykaan</a>.</p>
 </section>
 <img class="banner" src="https://raw.githubusercontent.com/cykaan/cykaan/main/banner-sunset.svg" alt="Brug in a sunset city">
